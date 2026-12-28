@@ -1,0 +1,25 @@
+input_id,species,accession,n_records,plasmid_records_by_header,total_length,gc_percent_of_acgt,gc_denominator_acgt,ambiguous_count,ambiguous_percent,ambiguous_detail
+INPUT_0001_Escherichia_coli_BL21_DE3_BL21_DE3,Escherichia coli,GCF_000009565.1,1,0,4558947,50.833,4558947,0,0.0,
+INPUT_0002_Escherichia_coli_CFT073_CFT073,Escherichia coli,GCF_000007445.1,1,0,5231428,50.478,5231148,280,0.00535,B:1;K:35;M:29;N:87;R:32;S:28;W:29;Y:39
+INPUT_0003_Escherichia_coli_O157_H7_str_Sakai_Sakai_substr_RIMD_0509952,Escherichia coli,GCF_000008865.2,3,2,5594605,50.484,5594605,0,0.0,
+INPUT_0004_Escherichia_coli_str_K_12_substr_MG1655_K_12_substr_MG1655,Escherichia coli,GCF_000005845.2,1,0,4641652,50.791,4641652,0,0.0,
+INPUT_0005_Escherichia_coli_str_K_12_substr_W3110_K_12_substr_W3110,Escherichia coli,GCF_000010245.2,1,0,4646332,50.8,4646332,0,0.0,
+INPUT_0006_Klebsiella_pneumoniae_KCTC_2242_KCTC_2242,Klebsiella pneumoniae,GCF_000220485.1,2,1,5462423,57.277,5462416,7,0.00013,N:6;R:1
+INPUT_0007_Klebsiella_pneumoniae_subsp_pneumoniae_HS11286_HS11286,Klebsiella pneumoniae,GCF_000240185.1,7,6,5682322,57.122,5682321,1,2e-05,N:1
+INPUT_0008_Klebsiella_pneumoniae_subsp_pneumoniae_KPNIH10_KPNIH10,Klebsiella pneumoniae,GCF_000281435.2,4,3,5767822,57.166,5767822,0,0.0,
+INPUT_0009_Klebsiella_pneumoniae_subsp_pneumoniae_MGH_78578_ATCC_700721_MGH_78578,Klebsiella pneumoniae,GCF_000016305.1,6,5,5694894,57.147,5694894,0,0.0,
+INPUT_0010_Klebsiella_pneumoniae_subsp_pneumoniae_NTUH_K2044_NTUH_K2044,Klebsiella pneumoniae,GCF_000009885.1,2,1,5472672,57.369,5472672,0,0.0,
+INPUT_0011_Pseudomonas_aeruginosa_19BR_19BR,Pseudomonas aeruginosa,GCF_000223945.1,1,0,6742964,66.126,6742964,0,0.0,
+INPUT_0012_Pseudomonas_aeruginosa_LESB58_LESB58,Pseudomonas aeruginosa,GCF_000026645.1,1,0,6601757,66.297,6601757,0,0.0,
+INPUT_0013_Pseudomonas_aeruginosa_PACS2_PACS2,Pseudomonas aeruginosa,GCF_000168335.1,1,0,6492423,66.329,6492423,0,0.0,
+INPUT_0014_Pseudomonas_aeruginosa_PAO1_PAO1,Pseudomonas aeruginosa,GCF_000006765.1,1,0,6264404,66.556,6264404,0,0.0,
+INPUT_0015_Pseudomonas_aeruginosa_UCBPP_PA14_UCBPP_PA14,Pseudomonas aeruginosa,GCF_000014625.1,1,0,6537648,66.292,6537637,11,0.00017,N:11
+INPUT_0016_Salmonella_enterica_subsp_enterica_serovar_Choleraesuis_str_SC_B67_SC_B67,Salmonella enterica,GCF_000008105.1,3,2,4944000,52.132,4944000,0,0.0,
+INPUT_0017_Salmonella_enterica_subsp_enterica_serovar_Enteritidis_str_P125109_P125109,Salmonella enterica,GCF_000009505.1,1,0,4685848,52.167,4685848,0,0.0,
+INPUT_0018_Salmonella_enterica_subsp_enterica_serovar_Gallinarum_str_287_91_287_91,Salmonella enterica,GCF_000009525.1,1,0,4658697,52.205,4658697,0,0.0,
+INPUT_0019_Salmonella_enterica_subsp_enterica_serovar_Typhi_str_Ty2_Ty2,Salmonella enterica,GCF_000007545.1,1,0,4791961,52.052,4791950,11,0.00023,K:1;M:2;R:4;S:1;Y:3
+INPUT_0020_Salmonella_enterica_subsp_enterica_serovar_Typhimurium_str_LT2_LT2,Salmonella enterica,GCF_000006945.2,2,1,4951383,52.239,4951383,0,0.0,
+INPUT_0021_GCF_000010385_1_genomic,Escherichia coli,GCF_000010385.1,7,6,5155626,50.745,5155626,0,0.0,
+INPUT_0022_GCF_000281535_2_genomic,Klebsiella pneumoniae,GCF_000281535.2,4,3,5766615,57.167,5766615,0,0.0,
+INPUT_0023_GCF_000011885_1_genomic,Salmonella enterica,GCF_000011885.1,1,0,4585229,52.164,4585229,0,0.0,
+INPUT_0024_GCF_000223965_1_genomic,Pseudomonas aeruginosa,GCF_000223965.1,1,0,6719211,66.145,6719211,0,0.0,

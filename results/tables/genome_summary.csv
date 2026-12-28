@@ -1,0 +1,16 @@
+Genome,Species,Original_records,Analysis_status,Unique_ORFs,Unique_ORF_ARO_Hits,Unique_ARO,Perfect_records,Strict_records,Loose_records
+Escherichia_coli_BL21_DE3_BL21_DE3.fna,Escherichia coli,53,DETECTIONS_FOUND,53,53,52,22,31,0
+Escherichia_coli_O157_H7_str_Sakai_Sakai_substr_RIMD_0509952.fna,Escherichia coli,51,DETECTIONS_FOUND,51,51,50,10,41,0
+Escherichia_coli_str_K_12_substr_MG1655_K_12_substr_MG1655.fna,Escherichia coli,52,DETECTIONS_FOUND,52,52,51,36,16,0
+Escherichia_coli_str_K_12_substr_W3110_K_12_substr_W3110.fna,Escherichia coli,52,DETECTIONS_FOUND,52,52,51,37,15,0
+Klebsiella_pneumoniae_subsp_pneumoniae_KPNIH10_KPNIH10.fna,Klebsiella pneumoniae,48,DETECTIONS_FOUND,48,48,44,17,31,0
+Klebsiella_pneumoniae_subsp_pneumoniae_MGH_78578_ATCC_700721_MGH_78578.fna,Klebsiella pneumoniae,45,DETECTIONS_FOUND,45,45,42,15,30,0
+Klebsiella_pneumoniae_subsp_pneumoniae_NTUH_K2044_NTUH_K2044.fna,Klebsiella pneumoniae,30,DETECTIONS_FOUND,30,30,28,4,26,0
+Pseudomonas_aeruginosa_19BR_19BR.fna,Pseudomonas aeruginosa,64,DETECTIONS_FOUND,64,64,63,27,37,0
+Pseudomonas_aeruginosa_LESB58_LESB58.fna,Pseudomonas aeruginosa,59,DETECTIONS_FOUND,59,59,58,28,31,0
+Pseudomonas_aeruginosa_PACS2_PACS2.fna,Pseudomonas aeruginosa,57,DETECTIONS_FOUND,57,57,57,28,29,0
+Pseudomonas_aeruginosa_PAO1_PAO1.fna,Pseudomonas aeruginosa,55,DETECTIONS_FOUND,55,55,55,39,16,0
+Salmonella_enterica_subsp_enterica_serovar_Choleraesuis_str_SC_B67_SC_B67.fna,Salmonella enterica,46,DETECTIONS_FOUND,46,46,44,8,38,0
+Salmonella_enterica_subsp_enterica_serovar_Enteritidis_str_P125109_P125109.fna,Salmonella enterica,31,DETECTIONS_FOUND,31,31,30,1,30,0
+Salmonella_enterica_subsp_enterica_serovar_Gallinarum_str_287_91_287_91.fna,Salmonella enterica,29,DETECTIONS_FOUND,29,29,28,0,29,0
+Salmonella_enterica_subsp_enterica_serovar_Typhimurium_str_LT2_LT2.fna,Salmonella enterica,31,DETECTIONS_FOUND,31,31,30,5,26,0

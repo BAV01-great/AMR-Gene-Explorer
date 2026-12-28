@@ -1,0 +1,689 @@
+ARO,ARO_name,Species,Genomes_with_detection,Species_genome_count,Within_species_prevalence_percent
+3000027,emrA,Escherichia coli,4,4,100.0
+3000074,emrB,Escherichia coli,4,4,100.0
+3000216,acrB,Escherichia coli,4,4,100.0
+3000254,emrY,Escherichia coli,4,4,100.0
+3000263,marA,Escherichia coli,4,4,100.0
+3000491,acrD,Escherichia coli,4,4,100.0
+3000499,AcrE,Escherichia coli,4,4,100.0
+3000508,gadX,Escherichia coli,4,4,100.0
+3000516,emrR,Escherichia coli,4,4,100.0
+3000518,CRP,Escherichia coli,4,4,100.0
+3000656,AcrS,Escherichia coli,4,4,100.0
+3000676,H-NS,Escherichia coli,4,4,100.0
+3000792,mdtA,Escherichia coli,4,4,100.0
+3000793,mdtB,Escherichia coli,4,4,100.0
+3000794,mdtC,Escherichia coli,4,4,100.0
+3000795,mdtE,Escherichia coli,4,4,100.0
+3000796,mdtF,Escherichia coli,4,4,100.0
+3000828,baeR,Escherichia coli,4,4,100.0
+3000830,cpxA,Escherichia coli,4,4,100.0
+3000832,evgA,Escherichia coli,4,4,100.0
+3000833,evgS,Escherichia coli,4,4,100.0
+3001214,mdtM,Escherichia coli,4,4,100.0
+3001216,mdtH,Escherichia coli,4,4,100.0
+3001328,Escherichia coli mdfA,Escherichia coli,4,4,100.0
+3002909,vanG,Escherichia coli,4,4,100.0
+3002986,bacA,Escherichia coli,4,4,100.0
+3003369,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,Escherichia coli,4,4,100.0
+3003378,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,Escherichia coli,4,4,100.0
+3003381,Escherichia coli soxR with mutation conferring antibiotic resistance,Escherichia coli,4,4,100.0
+3003511,Escherichia coli soxS with mutation conferring antibiotic resistance,Escherichia coli,4,4,100.0
+3003548,mdtN,Escherichia coli,4,4,100.0
+3003549,mdtO,Escherichia coli,4,4,100.0
+3003550,mdtP,Escherichia coli,4,4,100.0
+3003576,eptA,Escherichia coli,4,4,100.0
+3003577,ugd,Escherichia coli,4,4,100.0
+3003578,PmrF,Escherichia coli,4,4,100.0
+3003807,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",Escherichia coli,4,4,100.0
+3003841,kdpE,Escherichia coli,4,4,100.0
+3003843,leuO,Escherichia coli,4,4,100.0
+3003950,msbA,Escherichia coli,4,4,100.0
+3003952,YojI,Escherichia coli,4,4,100.0
+3004039,Escherichia coli emrE,Escherichia coli,4,4,100.0
+3004043,Escherichia coli acrA,Escherichia coli,4,4,100.0
+3004446,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,Escherichia coli,4,4,100.0
+3004580,Klebsiella pneumoniae KpnE,Escherichia coli,4,4,100.0
+3004583,Klebsiella pneumoniae KpnF,Escherichia coli,4,4,100.0
+3005053,ArnT,Escherichia coli,4,4,100.0
+3005069,rsmA,Escherichia coli,4,4,100.0
+3000502,AcrF,Escherichia coli,3,4,75.0
+3001329,mdtG,Escherichia coli,3,4,75.0
+3004290,Escherichia coli ampC beta-lactamase,Escherichia coli,2,4,50.0
+3006876,EC-15,Escherichia coli,2,4,50.0
+3000237,TolC,Escherichia coli,1,4,25.0
+3003900,Escherichia coli cyaA with mutation conferring resistance to fosfomycin,Escherichia coli,1,4,25.0
+3000149,FosA,Escherichia coli,0,4,0.0
+3000165,tet(A),Escherichia coli,0,4,0.0
+3000168,tet(D),Escherichia coli,0,4,0.0
+3000230,ANT(2'')-Ia,Escherichia coli,0,4,0.0
+3000316,mphA,Escherichia coli,0,4,0.0
+3000377,MexA,Escherichia coli,0,4,0.0
+3000378,MexB,Escherichia coli,0,4,0.0
+3000379,OprM,Escherichia coli,0,4,0.0
+3000410,sul1,Escherichia coli,0,4,0.0
+3000412,sul2,Escherichia coli,0,4,0.0
+3000413,sul3,Escherichia coli,0,4,0.0
+3000504,golS,Escherichia coli,0,4,0.0
+3000506,MexR,Escherichia coli,0,4,0.0
+3000777,adeF,Escherichia coli,0,4,0.0
+3000789,mdsA,Escherichia coli,0,4,0.0
+3000790,mdsB,Escherichia coli,0,4,0.0
+3000800,MexC,Escherichia coli,0,4,0.0
+3000801,MexD,Escherichia coli,0,4,0.0
+3000802,OprJ,Escherichia coli,0,4,0.0
+3000803,MexE,Escherichia coli,0,4,0.0
+3000804,MexF,Escherichia coli,0,4,0.0
+3000805,OprN,Escherichia coli,0,4,0.0
+3000806,MexG,Escherichia coli,0,4,0.0
+3000807,MexH,Escherichia coli,0,4,0.0
+3000808,MexI,Escherichia coli,0,4,0.0
+3000809,OpmD,Escherichia coli,0,4,0.0
+3000813,MexS,Escherichia coli,0,4,0.0
+3000814,MexT,Escherichia coli,0,4,0.0
+3000818,nalC,Escherichia coli,0,4,0.0
+3000819,nalD,Escherichia coli,0,4,0.0
+3000826,sdiA,Escherichia coli,0,4,0.0
+3000873,TEM-1,Escherichia coli,0,4,0.0
+3001029,TEM-163,Escherichia coli,0,4,0.0
+3001070,SHV-11,Escherichia coli,0,4,0.0
+3001071,SHV-12,Escherichia coli,0,4,0.0
+3001327,MdtK,Escherichia coli,0,4,0.0
+3001795,OXA-56,Escherichia coli,0,4,0.0
+3001796,OXA-50,Escherichia coli,0,4,0.0
+3002013,CMY-2,Escherichia coli,0,4,0.0
+3002313,KPC-3,Escherichia coli,0,4,0.0
+3002497,PDC-1,Escherichia coli,0,4,0.0
+3002500,PDC-3,Escherichia coli,0,4,0.0
+3002502,PDC-5,Escherichia coli,0,4,0.0
+3002569,AAC(6')-Iy,Escherichia coli,0,4,0.0
+3002571,AAC(6')-Iaa,Escherichia coli,0,4,0.0
+3002581,AAC(6')-Ib10,Escherichia coli,0,4,0.0
+3002601,aadA,Escherichia coli,0,4,0.0
+3002602,aadA2,Escherichia coli,0,4,0.0
+3002607,aadA7,Escherichia coli,0,4,0.0
+3002639,APH(3'')-Ib,Escherichia coli,0,4,0.0
+3002641,APH(3')-Ia,Escherichia coli,0,4,0.0
+3002645,APH(3')-IIb,Escherichia coli,0,4,0.0
+3002660,APH(6)-Id,Escherichia coli,0,4,0.0
+3002667,rmtD,Escherichia coli,0,4,0.0
+3002679,Pseudomonas aeruginosa catB7,Escherichia coli,0,4,0.0
+3002683,catA1,Escherichia coli,0,4,0.0
+3002693,cmlA1,Escherichia coli,0,4,0.0
+3002695,cmlA5,Escherichia coli,0,4,0.0
+3002703,cmx,Escherichia coli,0,4,0.0
+3002858,dfrA12,Escherichia coli,0,4,0.0
+3002965,vanW gene in vanG cluster,Escherichia coli,0,4,0.0
+3002985,arnA,Escherichia coli,0,4,0.0
+3003030,MexV,Escherichia coli,0,4,0.0
+3003031,MexW,Escherichia coli,0,4,0.0
+3003033,mexY,Escherichia coli,0,4,0.0
+3003294,Escherichia coli gyrA conferring resistance to fluoroquinolones,Escherichia coli,0,4,0.0
+3003307,Salmonella serovars gyrB conferring resistance to fluoroquinolones,Escherichia coli,0,4,0.0
+3003308,Escherichia coli parC conferring resistance to fluoroquinolones,Escherichia coli,0,4,0.0
+3003582,basR,Escherichia coli,0,4,0.0
+3003583,basS,Escherichia coli,0,4,0.0
+3003680,TriB,Escherichia coli,0,4,0.0
+3003681,TriC,Escherichia coli,0,4,0.0
+3003682,OpmH,Escherichia coli,0,4,0.0
+3003684,Pseudomonas aeruginosa gyrA conferring resistance to fluoroquinolones,Escherichia coli,0,4,0.0
+3003692,MexJ,Escherichia coli,0,4,0.0
+3003693,MexK,Escherichia coli,0,4,0.0
+3003698,mexP,Escherichia coli,0,4,0.0
+3003699,mexQ,Escherichia coli,0,4,0.0
+3003700,opmE,Escherichia coli,0,4,0.0
+3003704,mexM,Escherichia coli,0,4,0.0
+3003705,mexN,Escherichia coli,0,4,0.0
+3003709,MexZ,Escherichia coli,0,4,0.0
+3003793,SPM-1,Escherichia coli,0,4,0.0
+3003801,bcr-1,Escherichia coli,0,4,0.0
+3003839,Mrx,Escherichia coli,0,4,0.0
+3003890,Escherichia coli UhpT with mutation conferring resistance to fosfomycin,Escherichia coli,0,4,0.0
+3003922,oqxA,Escherichia coli,0,4,0.0
+3003923,oqxB,Escherichia coli,0,4,0.0
+3004038,Pseudomonas aeruginosa emrE,Escherichia coli,0,4,0.0
+3004045,Escherichia coli fabI mutations conferring resistance to isoniazid and triclosan,Escherichia coli,0,4,0.0
+3004054,Pseudomonas aeruginosa CpxR,Escherichia coli,0,4,0.0
+3004059,Type A NfxB,Escherichia coli,0,4,0.0
+3004072,OpmB,Escherichia coli,0,4,0.0
+3004073,MuxA,Escherichia coli,0,4,0.0
+3004074,MuxB,Escherichia coli,0,4,0.0
+3004075,MuxC,Escherichia coli,0,4,0.0
+3004077,PmpM,Escherichia coli,0,4,0.0
+3004107,Pseudomonas aeruginosa soxR,Escherichia coli,0,4,0.0
+3004111,FosA6,Escherichia coli,0,4,0.0
+3004122,Klebsiella pneumoniae OmpK37,Escherichia coli,0,4,0.0
+3004334,Salmonella enterica gyrA with mutation conferring resistance to triclosan,Escherichia coli,0,4,0.0
+3004588,Klebsiella pneumoniae KpnG,Escherichia coli,0,4,0.0
+3004597,Klebsiella pneumoniae KpnH,Escherichia coli,0,4,0.0
+3004656,catII from Escherichia coli K-12,Escherichia coli,0,4,0.0
+3005010,qacEdelta1,Escherichia coli,0,4,0.0
+3005040,YajC,Escherichia coli,0,4,0.0
+3005044,OmpA,Escherichia coli,0,4,0.0
+3005047,eptB,Escherichia coli,0,4,0.0
+3005059,LptD,Escherichia coli,0,4,0.0
+3005063,cprR,Escherichia coli,0,4,0.0
+3005064,cprS,Escherichia coli,0,4,0.0
+3005067,ParS,Escherichia coli,0,4,0.0
+3005068,ParR,Escherichia coli,0,4,0.0
+3005098,qacL,Escherichia coli,0,4,0.0
+3005727,OXA-494,Escherichia coli,0,4,0.0
+3007509,Shigella flexneri acrA,Escherichia coli,0,4,0.0
+3007682,MdtQ,Escherichia coli,0,4,0.0
+3008545,OXA-1127,Escherichia coli,0,4,0.0
+3000263,marA,Klebsiella pneumoniae,3,3,100.0
+3000516,emrR,Klebsiella pneumoniae,3,3,100.0
+3000518,CRP,Klebsiella pneumoniae,3,3,100.0
+3000676,H-NS,Klebsiella pneumoniae,3,3,100.0
+3000777,adeF,Klebsiella pneumoniae,3,3,100.0
+3000828,baeR,Klebsiella pneumoniae,3,3,100.0
+3001070,SHV-11,Klebsiella pneumoniae,3,3,100.0
+3002909,vanG,Klebsiella pneumoniae,3,3,100.0
+3003369,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,Klebsiella pneumoniae,3,3,100.0
+3003378,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,Klebsiella pneumoniae,3,3,100.0
+3003843,leuO,Klebsiella pneumoniae,3,3,100.0
+3003890,Escherichia coli UhpT with mutation conferring resistance to fosfomycin,Klebsiella pneumoniae,3,3,100.0
+3003922,oqxA,Klebsiella pneumoniae,3,3,100.0
+3003950,msbA,Klebsiella pneumoniae,3,3,100.0
+3004111,FosA6,Klebsiella pneumoniae,3,3,100.0
+3004122,Klebsiella pneumoniae OmpK37,Klebsiella pneumoniae,3,3,100.0
+3004446,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,Klebsiella pneumoniae,3,3,100.0
+3004580,Klebsiella pneumoniae KpnE,Klebsiella pneumoniae,3,3,100.0
+3004583,Klebsiella pneumoniae KpnF,Klebsiella pneumoniae,3,3,100.0
+3004588,Klebsiella pneumoniae KpnG,Klebsiella pneumoniae,3,3,100.0
+3004597,Klebsiella pneumoniae KpnH,Klebsiella pneumoniae,3,3,100.0
+3005044,OmpA,Klebsiella pneumoniae,3,3,100.0
+3005047,eptB,Klebsiella pneumoniae,3,3,100.0
+3005053,ArnT,Klebsiella pneumoniae,3,3,100.0
+3005059,LptD,Klebsiella pneumoniae,3,3,100.0
+3005069,rsmA,Klebsiella pneumoniae,3,3,100.0
+3007509,Shigella flexneri acrA,Klebsiella pneumoniae,3,3,100.0
+3007682,MdtQ,Klebsiella pneumoniae,3,3,100.0
+3000410,sul1,Klebsiella pneumoniae,2,3,66.7
+3000873,TEM-1,Klebsiella pneumoniae,2,3,66.7
+3002581,AAC(6')-Ib10,Klebsiella pneumoniae,2,3,66.7
+3002641,APH(3')-Ia,Klebsiella pneumoniae,2,3,66.7
+3002683,catA1,Klebsiella pneumoniae,2,3,66.7
+3005010,qacEdelta1,Klebsiella pneumoniae,2,3,66.7
+3000168,tet(D),Klebsiella pneumoniae,1,3,33.3
+3000230,ANT(2'')-Ia,Klebsiella pneumoniae,1,3,33.3
+3000316,mphA,Klebsiella pneumoniae,1,3,33.3
+3000412,sul2,Klebsiella pneumoniae,1,3,33.3
+3001071,SHV-12,Klebsiella pneumoniae,1,3,33.3
+3002313,KPC-3,Klebsiella pneumoniae,1,3,33.3
+3002601,aadA,Klebsiella pneumoniae,1,3,33.3
+3002602,aadA2,Klebsiella pneumoniae,1,3,33.3
+3002639,APH(3'')-Ib,Klebsiella pneumoniae,1,3,33.3
+3002660,APH(6)-Id,Klebsiella pneumoniae,1,3,33.3
+3002695,cmlA5,Klebsiella pneumoniae,1,3,33.3
+3002858,dfrA12,Klebsiella pneumoniae,1,3,33.3
+3003294,Escherichia coli gyrA conferring resistance to fluoroquinolones,Klebsiella pneumoniae,1,3,33.3
+3003307,Salmonella serovars gyrB conferring resistance to fluoroquinolones,Klebsiella pneumoniae,1,3,33.3
+3003308,Escherichia coli parC conferring resistance to fluoroquinolones,Klebsiella pneumoniae,1,3,33.3
+3003839,Mrx,Klebsiella pneumoniae,1,3,33.3
+3003923,oqxB,Klebsiella pneumoniae,1,3,33.3
+3004045,Escherichia coli fabI mutations conferring resistance to isoniazid and triclosan,Klebsiella pneumoniae,1,3,33.3
+3000027,emrA,Klebsiella pneumoniae,0,3,0.0
+3000074,emrB,Klebsiella pneumoniae,0,3,0.0
+3000149,FosA,Klebsiella pneumoniae,0,3,0.0
+3000165,tet(A),Klebsiella pneumoniae,0,3,0.0
+3000216,acrB,Klebsiella pneumoniae,0,3,0.0
+3000237,TolC,Klebsiella pneumoniae,0,3,0.0
+3000254,emrY,Klebsiella pneumoniae,0,3,0.0
+3000377,MexA,Klebsiella pneumoniae,0,3,0.0
+3000378,MexB,Klebsiella pneumoniae,0,3,0.0
+3000379,OprM,Klebsiella pneumoniae,0,3,0.0
+3000413,sul3,Klebsiella pneumoniae,0,3,0.0
+3000491,acrD,Klebsiella pneumoniae,0,3,0.0
+3000499,AcrE,Klebsiella pneumoniae,0,3,0.0
+3000502,AcrF,Klebsiella pneumoniae,0,3,0.0
+3000504,golS,Klebsiella pneumoniae,0,3,0.0
+3000506,MexR,Klebsiella pneumoniae,0,3,0.0
+3000508,gadX,Klebsiella pneumoniae,0,3,0.0
+3000656,AcrS,Klebsiella pneumoniae,0,3,0.0
+3000789,mdsA,Klebsiella pneumoniae,0,3,0.0
+3000790,mdsB,Klebsiella pneumoniae,0,3,0.0
+3000792,mdtA,Klebsiella pneumoniae,0,3,0.0
+3000793,mdtB,Klebsiella pneumoniae,0,3,0.0
+3000794,mdtC,Klebsiella pneumoniae,0,3,0.0
+3000795,mdtE,Klebsiella pneumoniae,0,3,0.0
+3000796,mdtF,Klebsiella pneumoniae,0,3,0.0
+3000800,MexC,Klebsiella pneumoniae,0,3,0.0
+3000801,MexD,Klebsiella pneumoniae,0,3,0.0
+3000802,OprJ,Klebsiella pneumoniae,0,3,0.0
+3000803,MexE,Klebsiella pneumoniae,0,3,0.0
+3000804,MexF,Klebsiella pneumoniae,0,3,0.0
+3000805,OprN,Klebsiella pneumoniae,0,3,0.0
+3000806,MexG,Klebsiella pneumoniae,0,3,0.0
+3000807,MexH,Klebsiella pneumoniae,0,3,0.0
+3000808,MexI,Klebsiella pneumoniae,0,3,0.0
+3000809,OpmD,Klebsiella pneumoniae,0,3,0.0
+3000813,MexS,Klebsiella pneumoniae,0,3,0.0
+3000814,MexT,Klebsiella pneumoniae,0,3,0.0
+3000818,nalC,Klebsiella pneumoniae,0,3,0.0
+3000819,nalD,Klebsiella pneumoniae,0,3,0.0
+3000826,sdiA,Klebsiella pneumoniae,0,3,0.0
+3000830,cpxA,Klebsiella pneumoniae,0,3,0.0
+3000832,evgA,Klebsiella pneumoniae,0,3,0.0
+3000833,evgS,Klebsiella pneumoniae,0,3,0.0
+3001029,TEM-163,Klebsiella pneumoniae,0,3,0.0
+3001214,mdtM,Klebsiella pneumoniae,0,3,0.0
+3001216,mdtH,Klebsiella pneumoniae,0,3,0.0
+3001327,MdtK,Klebsiella pneumoniae,0,3,0.0
+3001328,Escherichia coli mdfA,Klebsiella pneumoniae,0,3,0.0
+3001329,mdtG,Klebsiella pneumoniae,0,3,0.0
+3001795,OXA-56,Klebsiella pneumoniae,0,3,0.0
+3001796,OXA-50,Klebsiella pneumoniae,0,3,0.0
+3002013,CMY-2,Klebsiella pneumoniae,0,3,0.0
+3002497,PDC-1,Klebsiella pneumoniae,0,3,0.0
+3002500,PDC-3,Klebsiella pneumoniae,0,3,0.0
+3002502,PDC-5,Klebsiella pneumoniae,0,3,0.0
+3002569,AAC(6')-Iy,Klebsiella pneumoniae,0,3,0.0
+3002571,AAC(6')-Iaa,Klebsiella pneumoniae,0,3,0.0
+3002607,aadA7,Klebsiella pneumoniae,0,3,0.0
+3002645,APH(3')-IIb,Klebsiella pneumoniae,0,3,0.0
+3002667,rmtD,Klebsiella pneumoniae,0,3,0.0
+3002679,Pseudomonas aeruginosa catB7,Klebsiella pneumoniae,0,3,0.0
+3002693,cmlA1,Klebsiella pneumoniae,0,3,0.0
+3002703,cmx,Klebsiella pneumoniae,0,3,0.0
+3002965,vanW gene in vanG cluster,Klebsiella pneumoniae,0,3,0.0
+3002985,arnA,Klebsiella pneumoniae,0,3,0.0
+3002986,bacA,Klebsiella pneumoniae,0,3,0.0
+3003030,MexV,Klebsiella pneumoniae,0,3,0.0
+3003031,MexW,Klebsiella pneumoniae,0,3,0.0
+3003033,mexY,Klebsiella pneumoniae,0,3,0.0
+3003381,Escherichia coli soxR with mutation conferring antibiotic resistance,Klebsiella pneumoniae,0,3,0.0
+3003511,Escherichia coli soxS with mutation conferring antibiotic resistance,Klebsiella pneumoniae,0,3,0.0
+3003548,mdtN,Klebsiella pneumoniae,0,3,0.0
+3003549,mdtO,Klebsiella pneumoniae,0,3,0.0
+3003550,mdtP,Klebsiella pneumoniae,0,3,0.0
+3003576,eptA,Klebsiella pneumoniae,0,3,0.0
+3003577,ugd,Klebsiella pneumoniae,0,3,0.0
+3003578,PmrF,Klebsiella pneumoniae,0,3,0.0
+3003582,basR,Klebsiella pneumoniae,0,3,0.0
+3003583,basS,Klebsiella pneumoniae,0,3,0.0
+3003680,TriB,Klebsiella pneumoniae,0,3,0.0
+3003681,TriC,Klebsiella pneumoniae,0,3,0.0
+3003682,OpmH,Klebsiella pneumoniae,0,3,0.0
+3003684,Pseudomonas aeruginosa gyrA conferring resistance to fluoroquinolones,Klebsiella pneumoniae,0,3,0.0
+3003692,MexJ,Klebsiella pneumoniae,0,3,0.0
+3003693,MexK,Klebsiella pneumoniae,0,3,0.0
+3003698,mexP,Klebsiella pneumoniae,0,3,0.0
+3003699,mexQ,Klebsiella pneumoniae,0,3,0.0
+3003700,opmE,Klebsiella pneumoniae,0,3,0.0
+3003704,mexM,Klebsiella pneumoniae,0,3,0.0
+3003705,mexN,Klebsiella pneumoniae,0,3,0.0
+3003709,MexZ,Klebsiella pneumoniae,0,3,0.0
+3003793,SPM-1,Klebsiella pneumoniae,0,3,0.0
+3003801,bcr-1,Klebsiella pneumoniae,0,3,0.0
+3003807,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",Klebsiella pneumoniae,0,3,0.0
+3003841,kdpE,Klebsiella pneumoniae,0,3,0.0
+3003900,Escherichia coli cyaA with mutation conferring resistance to fosfomycin,Klebsiella pneumoniae,0,3,0.0
+3003952,YojI,Klebsiella pneumoniae,0,3,0.0
+3004038,Pseudomonas aeruginosa emrE,Klebsiella pneumoniae,0,3,0.0
+3004039,Escherichia coli emrE,Klebsiella pneumoniae,0,3,0.0
+3004043,Escherichia coli acrA,Klebsiella pneumoniae,0,3,0.0
+3004054,Pseudomonas aeruginosa CpxR,Klebsiella pneumoniae,0,3,0.0
+3004059,Type A NfxB,Klebsiella pneumoniae,0,3,0.0
+3004072,OpmB,Klebsiella pneumoniae,0,3,0.0
+3004073,MuxA,Klebsiella pneumoniae,0,3,0.0
+3004074,MuxB,Klebsiella pneumoniae,0,3,0.0
+3004075,MuxC,Klebsiella pneumoniae,0,3,0.0
+3004077,PmpM,Klebsiella pneumoniae,0,3,0.0
+3004107,Pseudomonas aeruginosa soxR,Klebsiella pneumoniae,0,3,0.0
+3004290,Escherichia coli ampC beta-lactamase,Klebsiella pneumoniae,0,3,0.0
+3004334,Salmonella enterica gyrA with mutation conferring resistance to triclosan,Klebsiella pneumoniae,0,3,0.0
+3004656,catII from Escherichia coli K-12,Klebsiella pneumoniae,0,3,0.0
+3005040,YajC,Klebsiella pneumoniae,0,3,0.0
+3005063,cprR,Klebsiella pneumoniae,0,3,0.0
+3005064,cprS,Klebsiella pneumoniae,0,3,0.0
+3005067,ParS,Klebsiella pneumoniae,0,3,0.0
+3005068,ParR,Klebsiella pneumoniae,0,3,0.0
+3005098,qacL,Klebsiella pneumoniae,0,3,0.0
+3005727,OXA-494,Klebsiella pneumoniae,0,3,0.0
+3006876,EC-15,Klebsiella pneumoniae,0,3,0.0
+3008545,OXA-1127,Klebsiella pneumoniae,0,3,0.0
+3000149,FosA,Pseudomonas aeruginosa,4,4,100.0
+3000377,MexA,Pseudomonas aeruginosa,4,4,100.0
+3000378,MexB,Pseudomonas aeruginosa,4,4,100.0
+3000379,OprM,Pseudomonas aeruginosa,4,4,100.0
+3000506,MexR,Pseudomonas aeruginosa,4,4,100.0
+3000801,MexD,Pseudomonas aeruginosa,4,4,100.0
+3000802,OprJ,Pseudomonas aeruginosa,4,4,100.0
+3000803,MexE,Pseudomonas aeruginosa,4,4,100.0
+3000805,OprN,Pseudomonas aeruginosa,4,4,100.0
+3000806,MexG,Pseudomonas aeruginosa,4,4,100.0
+3000807,MexH,Pseudomonas aeruginosa,4,4,100.0
+3000808,MexI,Pseudomonas aeruginosa,4,4,100.0
+3000809,OpmD,Pseudomonas aeruginosa,4,4,100.0
+3000813,MexS,Pseudomonas aeruginosa,4,4,100.0
+3000818,nalC,Pseudomonas aeruginosa,4,4,100.0
+3000819,nalD,Pseudomonas aeruginosa,4,4,100.0
+3002645,APH(3')-IIb,Pseudomonas aeruginosa,4,4,100.0
+3002679,Pseudomonas aeruginosa catB7,Pseudomonas aeruginosa,4,4,100.0
+3002965,vanW gene in vanG cluster,Pseudomonas aeruginosa,4,4,100.0
+3002985,arnA,Pseudomonas aeruginosa,4,4,100.0
+3003030,MexV,Pseudomonas aeruginosa,4,4,100.0
+3003031,MexW,Pseudomonas aeruginosa,4,4,100.0
+3003033,mexY,Pseudomonas aeruginosa,4,4,100.0
+3003583,basS,Pseudomonas aeruginosa,4,4,100.0
+3003680,TriB,Pseudomonas aeruginosa,4,4,100.0
+3003681,TriC,Pseudomonas aeruginosa,4,4,100.0
+3003682,OpmH,Pseudomonas aeruginosa,4,4,100.0
+3003692,MexJ,Pseudomonas aeruginosa,4,4,100.0
+3003693,MexK,Pseudomonas aeruginosa,4,4,100.0
+3003698,mexP,Pseudomonas aeruginosa,4,4,100.0
+3003699,mexQ,Pseudomonas aeruginosa,4,4,100.0
+3003700,opmE,Pseudomonas aeruginosa,4,4,100.0
+3003704,mexM,Pseudomonas aeruginosa,4,4,100.0
+3003705,mexN,Pseudomonas aeruginosa,4,4,100.0
+3003801,bcr-1,Pseudomonas aeruginosa,4,4,100.0
+3004038,Pseudomonas aeruginosa emrE,Pseudomonas aeruginosa,4,4,100.0
+3004054,Pseudomonas aeruginosa CpxR,Pseudomonas aeruginosa,4,4,100.0
+3004059,Type A NfxB,Pseudomonas aeruginosa,4,4,100.0
+3004072,OpmB,Pseudomonas aeruginosa,4,4,100.0
+3004074,MuxB,Pseudomonas aeruginosa,4,4,100.0
+3004075,MuxC,Pseudomonas aeruginosa,4,4,100.0
+3004077,PmpM,Pseudomonas aeruginosa,4,4,100.0
+3004107,Pseudomonas aeruginosa soxR,Pseudomonas aeruginosa,4,4,100.0
+3005040,YajC,Pseudomonas aeruginosa,4,4,100.0
+3005053,ArnT,Pseudomonas aeruginosa,4,4,100.0
+3005063,cprR,Pseudomonas aeruginosa,4,4,100.0
+3005064,cprS,Pseudomonas aeruginosa,4,4,100.0
+3005067,ParS,Pseudomonas aeruginosa,4,4,100.0
+3005068,ParR,Pseudomonas aeruginosa,4,4,100.0
+3005069,rsmA,Pseudomonas aeruginosa,4,4,100.0
+3000804,MexF,Pseudomonas aeruginosa,3,4,75.0
+3000814,MexT,Pseudomonas aeruginosa,3,4,75.0
+3003582,basR,Pseudomonas aeruginosa,3,4,75.0
+3004073,MuxA,Pseudomonas aeruginosa,3,4,75.0
+3000800,MexC,Pseudomonas aeruginosa,2,4,50.0
+3001796,OXA-50,Pseudomonas aeruginosa,2,4,50.0
+3002502,PDC-5,Pseudomonas aeruginosa,2,4,50.0
+3003684,Pseudomonas aeruginosa gyrA conferring resistance to fluoroquinolones,Pseudomonas aeruginosa,2,4,50.0
+3003709,MexZ,Pseudomonas aeruginosa,2,4,50.0
+3000410,sul1,Pseudomonas aeruginosa,1,4,25.0
+3000777,adeF,Pseudomonas aeruginosa,1,4,25.0
+3001795,OXA-56,Pseudomonas aeruginosa,1,4,25.0
+3002497,PDC-1,Pseudomonas aeruginosa,1,4,25.0
+3002500,PDC-3,Pseudomonas aeruginosa,1,4,25.0
+3002607,aadA7,Pseudomonas aeruginosa,1,4,25.0
+3002667,rmtD,Pseudomonas aeruginosa,1,4,25.0
+3002703,cmx,Pseudomonas aeruginosa,1,4,25.0
+3003793,SPM-1,Pseudomonas aeruginosa,1,4,25.0
+3005727,OXA-494,Pseudomonas aeruginosa,1,4,25.0
+3008545,OXA-1127,Pseudomonas aeruginosa,1,4,25.0
+3000027,emrA,Pseudomonas aeruginosa,0,4,0.0
+3000074,emrB,Pseudomonas aeruginosa,0,4,0.0
+3000165,tet(A),Pseudomonas aeruginosa,0,4,0.0
+3000168,tet(D),Pseudomonas aeruginosa,0,4,0.0
+3000216,acrB,Pseudomonas aeruginosa,0,4,0.0
+3000230,ANT(2'')-Ia,Pseudomonas aeruginosa,0,4,0.0
+3000237,TolC,Pseudomonas aeruginosa,0,4,0.0
+3000254,emrY,Pseudomonas aeruginosa,0,4,0.0
+3000263,marA,Pseudomonas aeruginosa,0,4,0.0
+3000316,mphA,Pseudomonas aeruginosa,0,4,0.0
+3000412,sul2,Pseudomonas aeruginosa,0,4,0.0
+3000413,sul3,Pseudomonas aeruginosa,0,4,0.0
+3000491,acrD,Pseudomonas aeruginosa,0,4,0.0
+3000499,AcrE,Pseudomonas aeruginosa,0,4,0.0
+3000502,AcrF,Pseudomonas aeruginosa,0,4,0.0
+3000504,golS,Pseudomonas aeruginosa,0,4,0.0
+3000508,gadX,Pseudomonas aeruginosa,0,4,0.0
+3000516,emrR,Pseudomonas aeruginosa,0,4,0.0
+3000518,CRP,Pseudomonas aeruginosa,0,4,0.0
+3000656,AcrS,Pseudomonas aeruginosa,0,4,0.0
+3000676,H-NS,Pseudomonas aeruginosa,0,4,0.0
+3000789,mdsA,Pseudomonas aeruginosa,0,4,0.0
+3000790,mdsB,Pseudomonas aeruginosa,0,4,0.0
+3000792,mdtA,Pseudomonas aeruginosa,0,4,0.0
+3000793,mdtB,Pseudomonas aeruginosa,0,4,0.0
+3000794,mdtC,Pseudomonas aeruginosa,0,4,0.0
+3000795,mdtE,Pseudomonas aeruginosa,0,4,0.0
+3000796,mdtF,Pseudomonas aeruginosa,0,4,0.0
+3000826,sdiA,Pseudomonas aeruginosa,0,4,0.0
+3000828,baeR,Pseudomonas aeruginosa,0,4,0.0
+3000830,cpxA,Pseudomonas aeruginosa,0,4,0.0
+3000832,evgA,Pseudomonas aeruginosa,0,4,0.0
+3000833,evgS,Pseudomonas aeruginosa,0,4,0.0
+3000873,TEM-1,Pseudomonas aeruginosa,0,4,0.0
+3001029,TEM-163,Pseudomonas aeruginosa,0,4,0.0
+3001070,SHV-11,Pseudomonas aeruginosa,0,4,0.0
+3001071,SHV-12,Pseudomonas aeruginosa,0,4,0.0
+3001214,mdtM,Pseudomonas aeruginosa,0,4,0.0
+3001216,mdtH,Pseudomonas aeruginosa,0,4,0.0
+3001327,MdtK,Pseudomonas aeruginosa,0,4,0.0
+3001328,Escherichia coli mdfA,Pseudomonas aeruginosa,0,4,0.0
+3001329,mdtG,Pseudomonas aeruginosa,0,4,0.0
+3002013,CMY-2,Pseudomonas aeruginosa,0,4,0.0
+3002313,KPC-3,Pseudomonas aeruginosa,0,4,0.0
+3002569,AAC(6')-Iy,Pseudomonas aeruginosa,0,4,0.0
+3002571,AAC(6')-Iaa,Pseudomonas aeruginosa,0,4,0.0
+3002581,AAC(6')-Ib10,Pseudomonas aeruginosa,0,4,0.0
+3002601,aadA,Pseudomonas aeruginosa,0,4,0.0
+3002602,aadA2,Pseudomonas aeruginosa,0,4,0.0
+3002639,APH(3'')-Ib,Pseudomonas aeruginosa,0,4,0.0
+3002641,APH(3')-Ia,Pseudomonas aeruginosa,0,4,0.0
+3002660,APH(6)-Id,Pseudomonas aeruginosa,0,4,0.0
+3002683,catA1,Pseudomonas aeruginosa,0,4,0.0
+3002693,cmlA1,Pseudomonas aeruginosa,0,4,0.0
+3002695,cmlA5,Pseudomonas aeruginosa,0,4,0.0
+3002858,dfrA12,Pseudomonas aeruginosa,0,4,0.0
+3002909,vanG,Pseudomonas aeruginosa,0,4,0.0
+3002986,bacA,Pseudomonas aeruginosa,0,4,0.0
+3003294,Escherichia coli gyrA conferring resistance to fluoroquinolones,Pseudomonas aeruginosa,0,4,0.0
+3003307,Salmonella serovars gyrB conferring resistance to fluoroquinolones,Pseudomonas aeruginosa,0,4,0.0
+3003308,Escherichia coli parC conferring resistance to fluoroquinolones,Pseudomonas aeruginosa,0,4,0.0
+3003369,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,Pseudomonas aeruginosa,0,4,0.0
+3003378,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,Pseudomonas aeruginosa,0,4,0.0
+3003381,Escherichia coli soxR with mutation conferring antibiotic resistance,Pseudomonas aeruginosa,0,4,0.0
+3003511,Escherichia coli soxS with mutation conferring antibiotic resistance,Pseudomonas aeruginosa,0,4,0.0
+3003548,mdtN,Pseudomonas aeruginosa,0,4,0.0
+3003549,mdtO,Pseudomonas aeruginosa,0,4,0.0
+3003550,mdtP,Pseudomonas aeruginosa,0,4,0.0
+3003576,eptA,Pseudomonas aeruginosa,0,4,0.0
+3003577,ugd,Pseudomonas aeruginosa,0,4,0.0
+3003578,PmrF,Pseudomonas aeruginosa,0,4,0.0
+3003807,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",Pseudomonas aeruginosa,0,4,0.0
+3003839,Mrx,Pseudomonas aeruginosa,0,4,0.0
+3003841,kdpE,Pseudomonas aeruginosa,0,4,0.0
+3003843,leuO,Pseudomonas aeruginosa,0,4,0.0
+3003890,Escherichia coli UhpT with mutation conferring resistance to fosfomycin,Pseudomonas aeruginosa,0,4,0.0
+3003900,Escherichia coli cyaA with mutation conferring resistance to fosfomycin,Pseudomonas aeruginosa,0,4,0.0
+3003922,oqxA,Pseudomonas aeruginosa,0,4,0.0
+3003923,oqxB,Pseudomonas aeruginosa,0,4,0.0
+3003950,msbA,Pseudomonas aeruginosa,0,4,0.0
+3003952,YojI,Pseudomonas aeruginosa,0,4,0.0
+3004039,Escherichia coli emrE,Pseudomonas aeruginosa,0,4,0.0
+3004043,Escherichia coli acrA,Pseudomonas aeruginosa,0,4,0.0
+3004045,Escherichia coli fabI mutations conferring resistance to isoniazid and triclosan,Pseudomonas aeruginosa,0,4,0.0
+3004111,FosA6,Pseudomonas aeruginosa,0,4,0.0
+3004122,Klebsiella pneumoniae OmpK37,Pseudomonas aeruginosa,0,4,0.0
+3004290,Escherichia coli ampC beta-lactamase,Pseudomonas aeruginosa,0,4,0.0
+3004334,Salmonella enterica gyrA with mutation conferring resistance to triclosan,Pseudomonas aeruginosa,0,4,0.0
+3004446,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,Pseudomonas aeruginosa,0,4,0.0
+3004580,Klebsiella pneumoniae KpnE,Pseudomonas aeruginosa,0,4,0.0
+3004583,Klebsiella pneumoniae KpnF,Pseudomonas aeruginosa,0,4,0.0
+3004588,Klebsiella pneumoniae KpnG,Pseudomonas aeruginosa,0,4,0.0
+3004597,Klebsiella pneumoniae KpnH,Pseudomonas aeruginosa,0,4,0.0
+3004656,catII from Escherichia coli K-12,Pseudomonas aeruginosa,0,4,0.0
+3005010,qacEdelta1,Pseudomonas aeruginosa,0,4,0.0
+3005044,OmpA,Pseudomonas aeruginosa,0,4,0.0
+3005047,eptB,Pseudomonas aeruginosa,0,4,0.0
+3005059,LptD,Pseudomonas aeruginosa,0,4,0.0
+3005098,qacL,Pseudomonas aeruginosa,0,4,0.0
+3006876,EC-15,Pseudomonas aeruginosa,0,4,0.0
+3007509,Shigella flexneri acrA,Pseudomonas aeruginosa,0,4,0.0
+3007682,MdtQ,Pseudomonas aeruginosa,0,4,0.0
+3000216,acrB,Salmonella enterica,4,4,100.0
+3000263,marA,Salmonella enterica,4,4,100.0
+3000504,golS,Salmonella enterica,4,4,100.0
+3000516,emrR,Salmonella enterica,4,4,100.0
+3000518,CRP,Salmonella enterica,4,4,100.0
+3000676,H-NS,Salmonella enterica,4,4,100.0
+3000826,sdiA,Salmonella enterica,4,4,100.0
+3000828,baeR,Salmonella enterica,4,4,100.0
+3001327,MdtK,Salmonella enterica,4,4,100.0
+3002909,vanG,Salmonella enterica,4,4,100.0
+3002986,bacA,Salmonella enterica,4,4,100.0
+3003369,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,Salmonella enterica,4,4,100.0
+3003378,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,Salmonella enterica,4,4,100.0
+3003381,Escherichia coli soxR with mutation conferring antibiotic resistance,Salmonella enterica,4,4,100.0
+3003511,Escherichia coli soxS with mutation conferring antibiotic resistance,Salmonella enterica,4,4,100.0
+3003578,PmrF,Salmonella enterica,4,4,100.0
+3003841,kdpE,Salmonella enterica,4,4,100.0
+3003890,Escherichia coli UhpT with mutation conferring resistance to fosfomycin,Salmonella enterica,4,4,100.0
+3003950,msbA,Salmonella enterica,4,4,100.0
+3004043,Escherichia coli acrA,Salmonella enterica,4,4,100.0
+3004446,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,Salmonella enterica,4,4,100.0
+3005053,ArnT,Salmonella enterica,4,4,100.0
+3005069,rsmA,Salmonella enterica,4,4,100.0
+3000074,emrB,Salmonella enterica,3,4,75.0
+3000777,adeF,Salmonella enterica,3,4,75.0
+3001328,Escherichia coli mdfA,Salmonella enterica,3,4,75.0
+3003843,leuO,Salmonella enterica,3,4,75.0
+3004580,Klebsiella pneumoniae KpnE,Salmonella enterica,3,4,75.0
+3004583,Klebsiella pneumoniae KpnF,Salmonella enterica,3,4,75.0
+3002569,AAC(6')-Iy,Salmonella enterica,2,4,50.0
+3002571,AAC(6')-Iaa,Salmonella enterica,2,4,50.0
+3004334,Salmonella enterica gyrA with mutation conferring resistance to triclosan,Salmonella enterica,2,4,50.0
+3000165,tet(A),Salmonella enterica,1,4,25.0
+3000410,sul1,Salmonella enterica,1,4,25.0
+3000413,sul3,Salmonella enterica,1,4,25.0
+3000789,mdsA,Salmonella enterica,1,4,25.0
+3000790,mdsB,Salmonella enterica,1,4,25.0
+3001029,TEM-163,Salmonella enterica,1,4,25.0
+3002013,CMY-2,Salmonella enterica,1,4,25.0
+3002601,aadA,Salmonella enterica,1,4,25.0
+3002602,aadA2,Salmonella enterica,1,4,25.0
+3002641,APH(3')-Ia,Salmonella enterica,1,4,25.0
+3002693,cmlA1,Salmonella enterica,1,4,25.0
+3002858,dfrA12,Salmonella enterica,1,4,25.0
+3003308,Escherichia coli parC conferring resistance to fluoroquinolones,Salmonella enterica,1,4,25.0
+3004656,catII from Escherichia coli K-12,Salmonella enterica,1,4,25.0
+3005010,qacEdelta1,Salmonella enterica,1,4,25.0
+3005098,qacL,Salmonella enterica,1,4,25.0
+3000027,emrA,Salmonella enterica,0,4,0.0
+3000149,FosA,Salmonella enterica,0,4,0.0
+3000168,tet(D),Salmonella enterica,0,4,0.0
+3000230,ANT(2'')-Ia,Salmonella enterica,0,4,0.0
+3000237,TolC,Salmonella enterica,0,4,0.0
+3000254,emrY,Salmonella enterica,0,4,0.0
+3000316,mphA,Salmonella enterica,0,4,0.0
+3000377,MexA,Salmonella enterica,0,4,0.0
+3000378,MexB,Salmonella enterica,0,4,0.0
+3000379,OprM,Salmonella enterica,0,4,0.0
+3000412,sul2,Salmonella enterica,0,4,0.0
+3000491,acrD,Salmonella enterica,0,4,0.0
+3000499,AcrE,Salmonella enterica,0,4,0.0
+3000502,AcrF,Salmonella enterica,0,4,0.0
+3000506,MexR,Salmonella enterica,0,4,0.0
+3000508,gadX,Salmonella enterica,0,4,0.0
+3000656,AcrS,Salmonella enterica,0,4,0.0
+3000792,mdtA,Salmonella enterica,0,4,0.0
+3000793,mdtB,Salmonella enterica,0,4,0.0
+3000794,mdtC,Salmonella enterica,0,4,0.0
+3000795,mdtE,Salmonella enterica,0,4,0.0
+3000796,mdtF,Salmonella enterica,0,4,0.0
+3000800,MexC,Salmonella enterica,0,4,0.0
+3000801,MexD,Salmonella enterica,0,4,0.0
+3000802,OprJ,Salmonella enterica,0,4,0.0
+3000803,MexE,Salmonella enterica,0,4,0.0
+3000804,MexF,Salmonella enterica,0,4,0.0
+3000805,OprN,Salmonella enterica,0,4,0.0
+3000806,MexG,Salmonella enterica,0,4,0.0
+3000807,MexH,Salmonella enterica,0,4,0.0
+3000808,MexI,Salmonella enterica,0,4,0.0
+3000809,OpmD,Salmonella enterica,0,4,0.0
+3000813,MexS,Salmonella enterica,0,4,0.0
+3000814,MexT,Salmonella enterica,0,4,0.0
+3000818,nalC,Salmonella enterica,0,4,0.0
+3000819,nalD,Salmonella enterica,0,4,0.0
+3000830,cpxA,Salmonella enterica,0,4,0.0
+3000832,evgA,Salmonella enterica,0,4,0.0
+3000833,evgS,Salmonella enterica,0,4,0.0
+3000873,TEM-1,Salmonella enterica,0,4,0.0
+3001070,SHV-11,Salmonella enterica,0,4,0.0
+3001071,SHV-12,Salmonella enterica,0,4,0.0
+3001214,mdtM,Salmonella enterica,0,4,0.0
+3001216,mdtH,Salmonella enterica,0,4,0.0
+3001329,mdtG,Salmonella enterica,0,4,0.0
+3001795,OXA-56,Salmonella enterica,0,4,0.0
+3001796,OXA-50,Salmonella enterica,0,4,0.0
+3002313,KPC-3,Salmonella enterica,0,4,0.0
+3002497,PDC-1,Salmonella enterica,0,4,0.0
+3002500,PDC-3,Salmonella enterica,0,4,0.0
+3002502,PDC-5,Salmonella enterica,0,4,0.0
+3002581,AAC(6')-Ib10,Salmonella enterica,0,4,0.0
+3002607,aadA7,Salmonella enterica,0,4,0.0
+3002639,APH(3'')-Ib,Salmonella enterica,0,4,0.0
+3002645,APH(3')-IIb,Salmonella enterica,0,4,0.0
+3002660,APH(6)-Id,Salmonella enterica,0,4,0.0
+3002667,rmtD,Salmonella enterica,0,4,0.0
+3002679,Pseudomonas aeruginosa catB7,Salmonella enterica,0,4,0.0
+3002683,catA1,Salmonella enterica,0,4,0.0
+3002695,cmlA5,Salmonella enterica,0,4,0.0
+3002703,cmx,Salmonella enterica,0,4,0.0
+3002965,vanW gene in vanG cluster,Salmonella enterica,0,4,0.0
+3002985,arnA,Salmonella enterica,0,4,0.0
+3003030,MexV,Salmonella enterica,0,4,0.0
+3003031,MexW,Salmonella enterica,0,4,0.0
+3003033,mexY,Salmonella enterica,0,4,0.0
+3003294,Escherichia coli gyrA conferring resistance to fluoroquinolones,Salmonella enterica,0,4,0.0
+3003307,Salmonella serovars gyrB conferring resistance to fluoroquinolones,Salmonella enterica,0,4,0.0
+3003548,mdtN,Salmonella enterica,0,4,0.0
+3003549,mdtO,Salmonella enterica,0,4,0.0
+3003550,mdtP,Salmonella enterica,0,4,0.0
+3003576,eptA,Salmonella enterica,0,4,0.0
+3003577,ugd,Salmonella enterica,0,4,0.0
+3003582,basR,Salmonella enterica,0,4,0.0
+3003583,basS,Salmonella enterica,0,4,0.0
+3003680,TriB,Salmonella enterica,0,4,0.0
+3003681,TriC,Salmonella enterica,0,4,0.0
+3003682,OpmH,Salmonella enterica,0,4,0.0
+3003684,Pseudomonas aeruginosa gyrA conferring resistance to fluoroquinolones,Salmonella enterica,0,4,0.0
+3003692,MexJ,Salmonella enterica,0,4,0.0
+3003693,MexK,Salmonella enterica,0,4,0.0
+3003698,mexP,Salmonella enterica,0,4,0.0
+3003699,mexQ,Salmonella enterica,0,4,0.0
+3003700,opmE,Salmonella enterica,0,4,0.0
+3003704,mexM,Salmonella enterica,0,4,0.0
+3003705,mexN,Salmonella enterica,0,4,0.0
+3003709,MexZ,Salmonella enterica,0,4,0.0
+3003793,SPM-1,Salmonella enterica,0,4,0.0
+3003801,bcr-1,Salmonella enterica,0,4,0.0
+3003807,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",Salmonella enterica,0,4,0.0
+3003839,Mrx,Salmonella enterica,0,4,0.0
+3003900,Escherichia coli cyaA with mutation conferring resistance to fosfomycin,Salmonella enterica,0,4,0.0
+3003922,oqxA,Salmonella enterica,0,4,0.0
+3003923,oqxB,Salmonella enterica,0,4,0.0
+3003952,YojI,Salmonella enterica,0,4,0.0
+3004038,Pseudomonas aeruginosa emrE,Salmonella enterica,0,4,0.0
+3004039,Escherichia coli emrE,Salmonella enterica,0,4,0.0
+3004045,Escherichia coli fabI mutations conferring resistance to isoniazid and triclosan,Salmonella enterica,0,4,0.0
+3004054,Pseudomonas aeruginosa CpxR,Salmonella enterica,0,4,0.0
+3004059,Type A NfxB,Salmonella enterica,0,4,0.0
+3004072,OpmB,Salmonella enterica,0,4,0.0
+3004073,MuxA,Salmonella enterica,0,4,0.0
+3004074,MuxB,Salmonella enterica,0,4,0.0
+3004075,MuxC,Salmonella enterica,0,4,0.0
+3004077,PmpM,Salmonella enterica,0,4,0.0
+3004107,Pseudomonas aeruginosa soxR,Salmonella enterica,0,4,0.0
+3004111,FosA6,Salmonella enterica,0,4,0.0
+3004122,Klebsiella pneumoniae OmpK37,Salmonella enterica,0,4,0.0
+3004290,Escherichia coli ampC beta-lactamase,Salmonella enterica,0,4,0.0
+3004588,Klebsiella pneumoniae KpnG,Salmonella enterica,0,4,0.0
+3004597,Klebsiella pneumoniae KpnH,Salmonella enterica,0,4,0.0
+3005040,YajC,Salmonella enterica,0,4,0.0
+3005044,OmpA,Salmonella enterica,0,4,0.0
+3005047,eptB,Salmonella enterica,0,4,0.0
+3005059,LptD,Salmonella enterica,0,4,0.0
+3005063,cprR,Salmonella enterica,0,4,0.0
+3005064,cprS,Salmonella enterica,0,4,0.0
+3005067,ParS,Salmonella enterica,0,4,0.0
+3005068,ParR,Salmonella enterica,0,4,0.0
+3005727,OXA-494,Salmonella enterica,0,4,0.0
+3006876,EC-15,Salmonella enterica,0,4,0.0
+3007509,Shigella flexneri acrA,Salmonella enterica,0,4,0.0
+3007682,MdtQ,Salmonella enterica,0,4,0.0
+3008545,OXA-1127,Salmonella enterica,0,4,0.0

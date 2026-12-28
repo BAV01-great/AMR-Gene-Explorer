@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Local CARD database
+data/card_database/
+
+# Raw and generated genome FASTA files
+data/raw/
+data/ncbi_collected/
+data/rgi_accepted/
+data/rgi_batches/
+data/rgi_input/
+
+# Local RGI command-line outputs
+results/RGI_CL_results/
+
+# Temporary and intermediate files
+*.part
+*.tmp
+*.temp
+*.fai
+*.nhr
+*.nin
+*.nsq
+*.ndb
+*.not
+*.ntf
+*.nto
+*.phr
+*.pin
+*.psq
+*.pdb
+*.pjs
+*.pot
+*.ptf
+*.pto
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor-specific configuration
+.vscode/

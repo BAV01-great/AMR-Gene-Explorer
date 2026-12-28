@@ -1,0 +1,2 @@
+input_id,species,accession,organism,strain,assembly_level,source_type,source_path,fasta_path,rgi_fasta_path,card_batch,rgi_suitability,review_decision
+INPUT_0006_Klebsiella_pneumoniae_KCTC_2242_KCTC_2242,Klebsiella pneumoniae,GCF_000220485.1,Klebsiella pneumoniae KCTC 2242,KCTC 2242,Complete Genome,LOCAL,/home/bav_001/AMR-Gene-Explorer/data/raw/Klebsiella_pneumoniae/Klebsiella_pneumoniae_KCTC_2242_KCTC_2242.fna,/home/bav_001/AMR-Gene-Explorer/data/raw/Klebsiella_pneumoniae/Klebsiella_pneumoniae_KCTC_2242_KCTC_2242.fna,,,EXCLUDED_BY_USER,DECLINED

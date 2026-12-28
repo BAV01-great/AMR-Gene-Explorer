@@ -1,0 +1,14 @@
+{
+    "total_inputs": 24,
+    "accepted_or_approved": 20,
+    "rgi_ready_files": 20,
+    "review_required": 3,
+    "declined": 1,
+    "rejected": 0,
+    "duplicates": 0,
+    "rgi_batches": 10,
+    "batch_size": 2,
+    "minimum_length_threshold": null,
+    "assembly_level_required": false,
+    "created": "2026-12-28T14:05:45"
+}

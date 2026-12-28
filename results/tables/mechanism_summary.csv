@@ -1,0 +1,6 @@
+Resistance_Mechanism,Genomes,Prevalence_percent,Species_detected,Escherichia_coli_genomes,Escherichia_coli_prevalence_percent,Klebsiella_pneumoniae_genomes,Klebsiella_pneumoniae_prevalence_percent,Pseudomonas_aeruginosa_genomes,Pseudomonas_aeruginosa_prevalence_percent,Salmonella_enterica_genomes,Salmonella_enterica_prevalence_percent
+antibiotic efflux,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+antibiotic inactivation,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+antibiotic target alteration,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+reduced permeability to antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+antibiotic target replacement,4,26.7,Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,0,0.0,2,66.7,1,25.0,1,25.0

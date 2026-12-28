@@ -1,0 +1,3 @@
+sequence_fingerprint,decision,decision_date,input_path,reason
+0cee52bd0f547e85755b7d0639efec3fb9f44e96017f9713e28a73ae528dfd48,DECLINE,2026-12-28T13:34:36,data/raw/Klebsiella_pneumoniae/Klebsiella_pneumoniae_KCTC_2242_KCTC_2242.fna,7 ambiguous bases (0.00013%)
+4f203551d0177dfc1a4da17d310700c4c9a31998cbbbeaeabbb863ebc05818c0,APPROVE,2026-12-28T13:34:39,data/raw/Klebsiella_pneumoniae/Klebsiella_pneumoniae_subsp_pneumoniae_HS11286_HS11286.fna,1 ambiguous bases (0.00002%)

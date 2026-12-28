@@ -1,0 +1,27 @@
+Drug_Class,Genomes,Prevalence_percent,Species_detected,Escherichia_coli_genomes,Escherichia_coli_prevalence_percent,Klebsiella_pneumoniae_genomes,Klebsiella_pneumoniae_prevalence_percent,Pseudomonas_aeruginosa_genomes,Pseudomonas_aeruginosa_prevalence_percent,Salmonella_enterica_genomes,Salmonella_enterica_prevalence_percent
+aminocoumarin antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+aminoglycoside antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+carbapenem,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+cephalosporin,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+diaminopyrimidine antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+disinfecting agents and antiseptics,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+fluoroquinolone antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+glycopeptide antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+glycylcycline,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+macrolide antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+monobactam,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+penicillin beta-lactam,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+peptide antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+phenicol antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+rifamycin antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+tetracycline antibiotic,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,100.0,3,100.0,4,100.0,4,100.0
+phosphonic acid antibiotic,14,93.3,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,3,75.0,3,100.0,4,100.0,4,100.0
+elfamycin antibiotic,11,73.3,Escherichia coli; Klebsiella pneumoniae; Salmonella enterica,4,100.0,3,100.0,0,0.0,4,100.0
+nitroimidazole antibiotic,11,73.3,Escherichia coli; Klebsiella pneumoniae; Salmonella enterica,4,100.0,3,100.0,0,0.0,4,100.0
+nucleoside antibiotic,10,66.7,Escherichia coli; Klebsiella pneumoniae; Salmonella enterica,4,100.0,3,100.0,0,0.0,3,75.0
+sulfonamide antibiotic,7,46.7,Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,0,0.0,2,66.7,4,100.0,1,25.0
+bicyclomycin-like antibiotic,4,26.7,Pseudomonas aeruginosa,0,0.0,0,0.0,4,100.0,0,0.0
+lincosamide antibiotic,4,26.7,Escherichia coli,4,100.0,0,0.0,0,0.0,0,0.0
+oxazolidinone antibiotic,4,26.7,Pseudomonas aeruginosa,0,0.0,0,0.0,4,100.0,0,0.0
+nitrofuran antibiotic,3,20.0,Klebsiella pneumoniae,0,0.0,3,100.0,0,0.0,0,0.0
+isoniazid-like antibiotic,1,6.7,Klebsiella pneumoniae,0,0.0,1,33.3,0,0.0,0,0.0

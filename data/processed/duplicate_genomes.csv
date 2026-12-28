@@ -1,0 +1,1 @@
+input_id,species,accession,source,source_type,source_path,organism,strain,assembly_name,assembly_level,genome_size,biosample,isolation_source,host,location,collection_date,download_status,download_error,fasta_path,file_sha256,sequence_fingerprint,duplicate_of,rgi_fasta_path,card_batch,review_decision

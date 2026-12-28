@@ -1,0 +1,3 @@
+Species_in_dataset,Species_represented,ARO,ARO_name,Genomes,Prevalence_percent,Species_detected,Species_count,Escherichia_coli_genomes_n,Escherichia_coli_prevalence_percent,Klebsiella_pneumoniae_genomes_n,Klebsiella_pneumoniae_prevalence_percent,Pseudomonas_aeruginosa_genomes_n,Pseudomonas_aeruginosa_prevalence_percent,Salmonella_enterica_genomes_n,Salmonella_enterica_prevalence_percent
+4,4,3005053,ArnT,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,4,100.0,3,100.0,4,100.0,4,100.0
+4,4,3005069,rsmA,15,100.0,Escherichia coli; Klebsiella pneumoniae; Pseudomonas aeruginosa; Salmonella enterica,4,4,100.0,3,100.0,4,100.0,4,100.0
