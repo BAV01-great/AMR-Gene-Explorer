@@ -248,3 +248,119 @@ The results do not independently establish:
 Experimental antimicrobial susceptibility testing and other appropriate laboratory investigations would be needed to evaluate phenotypic resistance.
 
 The current analysis is restricted to gene-level detection and comparison. Promoter and other regulatory-region analyses are outside the scope of this project.
+
+## 10. Rationale Behind Dataset and File-Management Decisions
+
+### 10.1 Why Begin with 20 Genomes?
+
+The initial collection contained five genomes for each of the four selected bacterial species.
+
+This gave the project a balanced starting dataset, with equal numbers of genomes represented per species. It provided a manageable collection for the initial genome preparation and CARD website analysis workflow.
+
+The original 20 genomes should be distinguished from the later expanded collection.
+
+### 10.2 Why Expand the Dataset to 24?
+
+Four additional genomes were collected from NCBI RefSeq, one for each target species.
+
+The expansion was intended to test the pipeline with additional inputs and demonstrate that it was not restricted to the original 20-genome collection.
+
+These four additional genomes were not included in the completed CARD website analysis.
+
+### 10.3 Why Use NCBI RefSeq?
+
+NCBI RefSeq provides reference genome assembly records with associated metadata.
+
+The collection workflow requests assemblies classified as complete genomes because complete assemblies are preferable when the objective is to inspect genome-wide sequence content without the additional fragmentation associated with less-complete assembly levels.
+
+However, the current pipeline records assembly level rather than enforcing it as a mandatory validation condition. This distinction is important when interpreting the validation results.
+
+### 10.4 Why Keep Local and NCBI Genomes in Separate Directories?
+
+The original local FASTA files and newly collected NCBI FASTA files have different provenance.
+
+Keeping them under separate directories makes their origins clear and makes it easier to trace the source of each input.
+
+The consolidated genome catalogue brings their metadata together without requiring the original files to be moved into one directory.
+
+### 10.5 Why Maintain a Genome Catalogue?
+
+The genome catalogue provides one consolidated record for every genome entry.
+
+It combines organism identity, strain, accession, source, assembly information, file locations, validation outcomes, duplicate information and RGI preparation decisions.
+
+This is useful because the project has several input sources and processing stages. The catalogue provides a central reference for connecting those stages.
+
+### 10.6 Why Maintain Separate Metadata Files?
+
+| File | Why it exists |
+|---|---|
+| `genome_metadata.csv` | Maintains genome identity, provenance, accession and file relationships. |
+| `genome_statistics.csv` | Separates sequence measurements from descriptive metadata. |
+| `validation_report.csv` | Provides an auditable record of the checks performed and their outcomes. |
+| `review_decisions.csv` | Preserves manual decisions between pipeline runs. |
+| `pipeline_summary.json` | Provides a compact snapshot of the latest pipeline run. |
+
+Separating these records makes it easier to inspect a specific aspect of the workflow without searching through one oversized file.
+
+### 10.7 Why Keep Both File Hashes and Sequence Fingerprints?
+
+A file hash identifies the exact file contents, while a sequence fingerprint represents the collection of sequences within a FASTA file.
+
+This distinction helps identify duplicate inputs even when headers or record ordering differ.
+
+It also supports traceability when the same sequence collection is encountered under a different filename.
+
+### 10.8 Why Preserve Manual Review Decisions?
+
+Review decisions should not need to be repeated every time the pipeline is run.
+
+The project associates decisions with sequence fingerprints, allowing previous approval or decline decisions to be recognised when the corresponding sequence collection is encountered again.
+
+The recorded reason field contains validation flags; it should not be interpreted as a separate detailed explanation written by the reviewer.
+
+### 10.9 Why Generate RGI-Ready Copies?
+
+The original source files are retained unchanged.
+
+Separate named copies are created for downstream RGI preparation so that the files are easier to identify during manual uploads. Their filenames include species, strain and accession information where available.
+
+The accepted manifest records which files were prepared and provides a link back to their genome identifiers.
+
+### 10.10 Why Generate Batch Manifests?
+
+The CARD website upload process had a 20 MB limit. Dividing prepared files into small groups made manual submission easier to organise.
+
+The batch manifest records the assigned batch, genome identity, accession, source type, FASTA path and file size.
+
+This helps the user identify which files belong together and check their sizes before uploading.
+
+The current default is two genomes per batch. The program groups by file count, not combined file size, so the manifest's size information remains important.
+
+### 10.11 Why Generate `pipeline_summary.json`?
+
+The pipeline creates several reports, and manually counting their entries after every run would be inconvenient.
+
+The summary file provides the main run-level metrics in one machine-readable location, including:
+
+- Total inputs.
+- Accepted or approved genomes.
+- RGI-ready files.
+- Genomes requiring review.
+- Declined and rejected genomes.
+- Duplicate genomes.
+- Number of batches and batch size.
+- Run timestamp.
+
+It also records that no minimum length threshold or mandatory assembly-level requirement is applied.
+
+This is a summary of the latest run, not a permanent history of previous runs.
+
+### 10.12 Why Keep the Three Dataset Counts Separate?
+
+The 24 catalogue entries, 20 RGI-ready FASTA files and 15 completed CARD analyses represent different stages.
+
+They must remain separate because a genome can be collected without being accepted for RGI preparation, and an RGI-ready genome does not automatically have a completed CARD result.
+
+This distinction prevents the analysis from claiming that all collected or prepared genomes have already undergone resistance-gene detection.
+

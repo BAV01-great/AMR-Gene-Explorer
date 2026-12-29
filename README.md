@@ -276,3 +276,71 @@ Phenotypic antimicrobial susceptibility testing and other appropriate laboratory
 ## Disclaimer
 
 AMR-Gene-Explorer is an academic bioinformatics project. Its computational outputs are intended for research and educational purposes and should not be used as a substitute for clinical antimicrobial susceptibility testing.
+
+## Why the Project Was Designed This Way
+
+### Why Python and Biopython?
+
+Python is the main programming language used to coordinate the workflow, manage files, retrieve metadata, validate inputs, generate reports and organise analysis.
+
+Biopython is a Python library used specifically for biological sequence handling. Its `Bio.SeqIO` module parses FASTA records and allows the pipeline to inspect nucleotide sequences.
+
+Pandas is used to organise and analyse tabular RGI results, while Matplotlib generates visual summaries.
+
+Python is therefore the programming language, and Biopython is one of the biological computing libraries used within it.
+
+### Why Separate Genome Preparation from Result Analysis?
+
+Genome preparation and resistance-result analysis are different tasks.
+
+The preparation pipeline collects genomes, validates their FASTA files, records metadata and creates RGI-ready inputs.
+
+The analysis script processes CARD website RGI results that have already been obtained.
+
+Keeping these stages separate allows the analysis to be repeated without having to download and validate the genomes again. It also prevents the project from implying that preparing an input FASTA automatically produces a resistance-gene detection result.
+
+### Why Make the Pipeline Independent of a Fixed Genome Count?
+
+The original collection contained 20 genomes. Additional NCBI genomes were subsequently introduced to test whether the workflow could handle a changing dataset size.
+
+The pipeline discovers available FASTA files and builds its reports from the inputs it finds. This makes the workflow more reusable than one designed specifically around 20 genomes.
+
+### Why Preserve Original FASTA Files?
+
+Original genome files are kept separate from generated RGI-ready copies and batch copies.
+
+This preserves the source data and makes it possible to trace a prepared input back to its original file. Generated filenames also include organism, strain and accession information to make files easier to identify.
+
+### Why Use Upload Batches?
+
+The CARD website's upload limit was a practical constraint during the original analysis.
+
+The project therefore organises prepared genomes into small batches. The default is two genomes per batch, and the batch size can be changed.
+
+This makes manual uploads easier to organise, track and troubleshoot. It also creates a manifest showing which genomes belong to each batch.
+
+Batching is based on the number of files, not their combined size. File sizes should still be checked against the website's upload limit before submitting a batch.
+
+### Why Generate a Pipeline Summary?
+
+The `pipeline_summary.json` file provides a compact snapshot of a pipeline run.
+
+Instead of opening several CSV files to determine how many genomes were accepted, approved, flagged, declined or prepared, a user can inspect one summary file.
+
+It also records the batch size, number of batches, time of the run and the fact that no minimum genome-length threshold or mandatory assembly-level check is enforced.
+
+The summary describes the latest run; it is not a historical archive of every previous run.
+
+### Why Maintain Separate Metadata and Manifests?
+
+Different files answer different questions:
+
+- Genome metadata records where genomes came from and identifies them.
+- Genome statistics describe sequence properties.
+- Validation reports explain input checks and their outcomes.
+- Review decisions preserve manual decisions.
+- RGI manifests identify the FASTA files prepared for downstream analysis.
+- Batch manifests record how prepared files were grouped.
+
+Keeping these records separate makes the workflow easier to inspect and audit.
+

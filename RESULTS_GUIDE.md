@@ -285,3 +285,89 @@ It does not independently establish:
 Phenotypic antimicrobial susceptibility testing is required to assess actual susceptibility.
 
 Promoter and regulatory-region analysis and experimental validation were outside the scope of this project.
+
+## 9. Why These Analysis Outputs Were Generated
+
+The 14 tables and six figures were created to preserve different levels of information rather than forcing all results into one summary.
+
+### 9.1 Rationale for the 14 Tables
+
+| Output | Why it was generated |
+|---|---|
+| `all_records.csv` | Preserves the original imported RGI records so that grouped results can be traced back to their source rows. |
+| `genome_aro_detections.csv` | Removes repeated genome-ARO combinations for clearer genome-level detection counts. |
+| `genome_summary.csv` | Provides a compact comparison of the 15 analysed genomes. |
+| `species_summary.csv` | Aggregates results by species to support comparisons between the four represented organisms. |
+| `aro_presence_matrix.csv` | Makes it possible to inspect which ARO identifiers were detected in which genomes. |
+| `aro_prevalence.csv` | Quantifies how frequently each ARO identifier occurs across the analysed genomes. |
+| `drug_class_summary.csv` | Organises the drug-class annotations associated with detected determinants. |
+| `mechanism_summary.csv` | Organises the resistance-mechanism annotations associated with detected determinants. |
+| `non_homolog_model_records.csv` | Separates other CARD model categories for additional inspection. |
+| `cross_species_common_aros.csv` | Identifies ARO identifiers shared across all four represented species. |
+| `cross_species_prevalence.csv` | Allows ARO detection frequencies to be compared between species using species-specific denominators. |
+| `top_aro_by_species.csv` | Highlights the most frequently detected ARO identifiers within each represented species. |
+| `strain_amr_catalogue.csv` | Connects grouped detections with strain and genome metadata where a match is available. |
+| `strain_amr_summary.csv` | Provides a compact summary for each analysed genome or strain. |
+
+The tables are complementary. For example, `all_records.csv` preserves the original imported rows, whereas `genome_aro_detections.csv` groups repeated genome-ARO combinations. Both are necessary for traceability and interpretation.
+
+### 9.2 Rationale for the Six Figures
+
+| Figure | Why it was generated |
+|---|---|
+| `01_unique_aros_per_genome.png` | Compares the number of distinct ARO identifiers detected in each genome. |
+| `02_rgi_match_categories_per_genome.png` | Shows the distribution of Perfect, Strict and Loose RGI match categories across genomes. |
+| `03_aro_detections_by_species.png` | Provides a visual comparison of grouped ARO detections between species. |
+| `04_aro_presence_heatmap_top_prevalence.png` | Makes shared and genome-specific ARO detection patterns easier to identify. |
+| `05_top_aro_determinants.png` | Highlights frequently detected ARO identifiers in the analysed dataset. |
+| `06_top_aro_species_prevalence_heatmap.png` | Compares the prevalence of selected ARO identifiers between represented species. |
+
+The figures were selected to provide genome-level, species-level and ARO-level views of the same underlying result collection.
+
+### 9.3 Why Distinguish 703 Records from 683 Genome-ARO Detections?
+
+The 703 records represent the original rows imported from CARD website result files.
+
+The 683 genome-ARO detections represent unique combinations of genome, species and ARO identifier after grouping repeated records.
+
+This distinction matters because counting every original row as a separate genome-level detection could inflate the number of distinct detected AROs within a genome.
+
+The original records are retained so that this grouping does not discard the source information.
+
+### 9.4 Why Use Different Prevalence Denominators?
+
+Overall ARO prevalence uses the 15 genomes with completed CARD results.
+
+Species-specific prevalence uses only the analysed genomes belonging to that species.
+
+This prevents genomes without completed CARD results from being treated as though they were tested and had no detections.
+
+The resulting percentages describe this particular computational dataset. They are not estimates of resistance prevalence in the wider bacterial population.
+
+### 9.5 Why Retain the Non-Homolog Model Records?
+
+The additional model-type table makes it easier to inspect CARD records that do not have a model type containing `protein homolog`.
+
+These records are not automatically invalid. Keeping them separate supports careful interpretation without silently discarding them or treating them as independently confirmed resistance determinants.
+
+### 9.6 How to Interpret the Figures Together
+
+The figures answer different questions:
+
+- Figure 1 compares the number of distinct ARO identifiers per genome.
+- Figure 2 compares RGI match categories.
+- Figure 3 compares grouped detections by species.
+- Figure 4 shows which selected AROs occur in individual genomes.
+- Figure 5 highlights frequently detected ARO identifiers.
+- Figure 6 compares selected ARO prevalence across species.
+
+A higher count or prevalence in these figures indicates more frequent computational detection in the available dataset. It does not automatically indicate greater clinical resistance.
+
+### 9.7 Scientific Interpretation
+
+The outputs describe computational detections based on CARD reference models and RGI criteria.
+
+They do not establish gene expression, clinical susceptibility or resistance to a specific antimicrobial agent. Phenotypic antimicrobial susceptibility testing is needed to assess actual susceptibility.
+
+Promoter analysis, regulatory-region analysis and experimental validation were outside the scope of this project.
+

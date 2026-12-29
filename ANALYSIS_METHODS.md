@@ -296,3 +296,123 @@ A detected ARO or resistance-associated gene does not automatically establish th
 Phenotypic antimicrobial susceptibility testing and other appropriate laboratory investigations are necessary to evaluate actual resistance characteristics.
 
 The project is therefore a gene-level computational analysis and not a clinical diagnostic or phenotypic resistance prediction system.
+
+## 18. Rationale Behind the Methodological Choices
+
+### 18.1 Why Validate Before RGI Analysis?
+
+FASTA files are the input to downstream sequence analysis. A file that is unreadable, incorrectly structured, empty or contains unexpected sequence characters may cause processing errors or produce unreliable results.
+
+Validation is therefore performed before input preparation. It provides an opportunity to identify structural problems, possible non-nucleotide sequences, ambiguous bases and metadata inconsistencies before the files are used downstream.
+
+### 18.2 Why Use Biopython?
+
+FASTA files contain biological sequence records rather than ordinary unstructured text.
+
+Biopython's `SeqIO` module provides a sequence-aware way to parse records, inspect their identifiers and calculate sequence statistics. This is more appropriate for biological sequence handling than relying only on general text-processing operations.
+
+### 18.3 Why Flag Ambiguous Bases Instead of Automatically Rejecting Them?
+
+IUPAC symbols such as R, Y, S, W, K, M, B, D, H, V and N are valid representations of nucleotide ambiguity.
+
+Their presence does not automatically mean that a FASTA file is malformed. However, they indicate that the nucleotide identity is not fully specified at those positions.
+
+The pipeline therefore records these symbols and flags their presence for review rather than treating every ambiguous base as an invalid character.
+
+### 18.4 Why Calculate GC Content Using Only A, C, G and T?
+
+Ambiguous nucleotide symbols do not identify a definite A, C, G or T base.
+
+The pipeline therefore calculates GC percentage using only unambiguous A, C, G and T positions. This avoids treating ambiguous positions as if their exact nucleotide identity were known.
+
+### 18.5 Why Record Genome Length Without Enforcing a Minimum?
+
+Genome length is useful descriptive information for reviewing an assembly.
+
+However, the current implementation does not apply a minimum genome-length threshold. The project records the observed length without automatically rejecting a genome based on an arbitrary cutoff.
+
+Likewise, assembly level is recorded, but the current validation function does not enforce it as a mandatory acceptance condition. These are important implementation limitations and should not be confused with checks that the pipeline actually performs.
+
+### 18.6 Why Use Both File Hashes and Sequence Fingerprints?
+
+The two identifiers serve different purposes.
+
+- SHA-256 file hashes identify identical file contents at the byte level.
+- Sequence fingerprints are calculated from hashes of the individual sequences, sorted before being combined.
+
+The sequence fingerprint can therefore identify matching sequence collections even when FASTA headers or record ordering differ.
+
+Using both provides stronger duplicate tracking than relying only on filenames or accessions.
+
+Duplicate detection helps prevent the same genome sequence from being included more than once and artificially increasing downstream counts.
+
+### 18.7 Why Allow Manual Review?
+
+Not every validation flag represents a fatal input error.
+
+For example, ambiguous nucleotide bases are valid IUPAC symbols, but their presence warrants inspection. Automatically rejecting every flagged genome would discard potentially usable inputs.
+
+The review process allows a genome to be approved, declined or left pending. Decisions are associated with sequence fingerprints so they can be recognised in later pipeline runs.
+
+### 18.8 Why Generate Named RGI Copies?
+
+Accession-based filenames can be difficult to interpret when several genomes are being handled manually.
+
+The pipeline creates copies with species, strain and accession information in their filenames. This improves identification during manual CARD website uploads and makes the relationship between a file and its genome metadata easier to follow.
+
+The original FASTA files remain unchanged.
+
+### 18.9 Why Use Two-Genome Batches?
+
+The CARD website had a 20 MB upload limit during the project's manual analysis workflow.
+
+Small batches made the upload process easier to manage and troubleshoot. Two genomes became the default batch size, while the command-line option allows users to change it.
+
+The script groups files by count rather than calculating a maximum combined byte size. Therefore, the actual size of each batch must still be checked before uploading.
+
+### 18.10 Why Use a Pipeline Summary and Separate Reports?
+
+A pipeline run produces several types of information.
+
+The validation report explains the outcome for each genome. The statistics report records sequence measurements. The metadata file maintains genome identity and provenance. The review-decision file preserves manual decisions.
+
+The JSON summary provides a quick overview of the run without requiring the user to calculate counts from all those files.
+
+The manifests serve a different purpose: they identify the exact prepared FASTA files and their assigned batches.
+
+### 18.11 Why Keep Different RGI Counting Units?
+
+An original RGI record, an ORF, an ORF-ARO hit and a genome-ARO detection are not interchangeable.
+
+Multiple original records may refer to the same genome and ARO identifier. Grouping them prevents repeated records from being interpreted as separate genome-level detections.
+
+This explains why the original dataset contains 703 records but 683 unique genome-ARO detections.
+
+The separate counting units are retained so that the analysis does not hide the structure of the original CARD results.
+
+### 18.12 Why Calculate Prevalence Using Analysed Genomes?
+
+The completed CARD dataset contains 15 analysed genomes, not all 24 genomes in the expanded catalogue.
+
+Using 15 as the overall denominator ensures that prevalence reflects the genomes with available analysis results.
+
+Species-specific prevalence uses only the analysed genomes belonging to the relevant species. Using the full catalogue would incorrectly treat genomes without completed CARD results as though they had been analysed.
+
+### 18.13 Why Generate a Non-Homolog Model Review Table?
+
+The `non_homolog_model_records.csv` table separates records whose model type does not contain the text `protein homolog`.
+
+This makes other model categories easier to inspect without automatically treating them as invalid or confirmed resistance determinants.
+
+It is a supplementary review output, not an independent validation of resistance.
+
+### 18.14 Why Generate Multiple Tables and Figures?
+
+The analysis uses separate outputs because different questions require different levels of detail.
+
+Original records preserve the imported results. Genome-level summaries support comparisons between individual genomes. Species-level summaries aggregate detections by organism. ARO matrices and prevalence tables describe how detected identifiers are distributed.
+
+Figures provide visual summaries of these patterns, making similarities and differences easier to inspect.
+
+No single table or figure can adequately represent all these levels of analysis.
+
